@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PurpShop - Chợ thanh lý đồ dùng nhanh, an toàn và tiện lợi."
+    />
+    <title>PurpShop | Chợ thanh lý đồ dùng</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="top-bar">
+          <div class="top-left">Chợ đồ cũ văn minh · Mua bán trực tiếp · Tiết kiệm hơn</div>
+          <div class="top-right">Tin đã lưu · Trò chuyện · Hỗ trợ · <b>Đăng nhập</b></div>
+        </div>
+
+        <div class="main-header">
+          <a class="logo" href="./home.html" aria-label="PurpShop - Trang chủ">
+            Purp<span>Shop</span>
+          </a>
+          <form class="search-box" role="search">
+            <input
+              class="search-input"
+              type="search"
+              aria-label="Tìm kiếm sản phẩm"
+              placeholder="Bạn đang tìm món đồ cũ nào?"
+            />
+            <button class="search-btn" type="submit">TÌM</button>
+          </form>
+          <div class="header-actions">
+            <a class="post-btn" href="./create-post.html">＋ ĐĂNG TIN</a>
+            <a class="cart-link" href="./favorites.html" aria-label="Tin đã lưu">
+              <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" aria-hidden="true">
+                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21.2l8.7-8.7a5.5 5.5 0 0 0 .1-7.9z" />
+              </svg>
+              <span class="cart-count">2</span>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero-section" aria-label="Giới thiệu chợ thanh lý">
+          <svg class="hero-banner" viewBox="0 0 600 180" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Thanh lý nhanh, mua đồ tốt">
+            <defs>
+              <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#6b21a8" />
+                <stop offset="50%" stop-color="#9333ea" />
+                <stop offset="100%" stop-color="#c084fc" />
+              </linearGradient>
+            </defs>
+            <rect width="600" height="180" fill="url(#bannerGrad)" rx="8" />
+            <circle cx="500" cy="90" r="110" fill="#fff" opacity=".1" />
+            <circle cx="535" cy="42" r="54" fill="#fff" opacity=".14" />
+            <rect x="465" y="49" width="88" height="72" rx="8" fill="#fff" opacity=".92" />
+            <path d="M480 75h58M480 91h42M480 107h50" stroke="#9333ea" stroke-width="6" stroke-linecap="round" />
+            <circle cx="538" cy="111" r="19" fill="#6b21a8" />
+            <path d="m530 111 6 6 11-13" fill="none" stroke="#fff" stroke-width="4" />
+            <text x="36" y="58" fill="#fff" font-size="25" font-weight="800">ĐỒ CŨ, GIÁ TỐT</text>
+            <text x="36" y="87" fill="#f3e8ff" font-size="14">Thanh lý nhanh · Mua bán an tâm · Trao đồ đúng người</text>
+            <rect x="36" y="111" width="132" height="36" rx="18" fill="#fff" />
+            <text x="59" y="134" fill="#6b21a8" font-size="12" font-weight="800">KHÁM PHÁ NGAY</text>
+          </svg>
+
+          <div class="mini-banners">
+            <svg width="100%" height="86" viewBox="0 0 280 86" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Đăng tin miễn phí">
+              <rect width="280" height="86" fill="#faf5ff" rx="8" stroke="#e9d5ff" />
+              <circle cx="240" cy="43" r="30" fill="#e9d5ff" />
+              <text x="16" y="36" fill="#6b21a8" font-size="15" font-weight="800">ĐĂNG TIN MIỄN PHÍ</text>
+              <text x="16" y="58" fill="#71717a" font-size="11">Chụp ảnh, nhập giá và đăng bán</text>
+            </svg>
+            <svg width="100%" height="86" viewBox="0 0 280 86" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Giao dịch an tâm">
+              <rect width="280" height="86" fill="#f3e8ff" rx="8" stroke="#d8b4fe" />
+              <path d="M214 30h36l13 17v17h-49z" fill="#9333ea" opacity=".9" />
+              <circle cx="227" cy="66" r="6" fill="#581c87" />
+              <circle cx="253" cy="66" r="6" fill="#581c87" />
+              <text x="16" y="36" fill="#581c87" font-size="15" font-weight="800">GIAO DỊCH AN TÂM</text>
+              <text x="16" y="58" fill="#71717a" font-size="11">Kiểm tra kỹ trước khi nhận hàng</text>
+            </svg>
+          </div>
+        </section>
+
+        <nav class="quick-nav" aria-label="Danh mục thanh lý">
+          <a href="#"><span class="nav-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7e22ce" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" /><path d="M9 18h6" /></svg></span><span class="nav-label">Điện thoại</span></a>
+          <a href="#"><span class="nav-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7e22ce" stroke-width="2"><rect x="2" y="4" width="20" height="14" rx="2" /><path d="M8 22h8M12 18v4" /></svg></span><span class="nav-label">Điện tử</span></a>
+          <a href="#"><span class="nav-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7e22ce" stroke-width="2"><path d="M4 10h16v11H4zM7 10V6a5 5 0 0 1 10 0v4" /></svg></span><span class="nav-label">Thời trang</span></a>
+          <a href="#"><span class="nav-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7e22ce" stroke-width="2"><path d="M3 11h18v10H3zM6 11V7h12v4M8 15h8" /></svg></span><span class="nav-label">Nội thất</span></a>
+          <a href="#"><span class="nav-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7e22ce" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M8 8h8v8H8z" /></svg></span><span class="nav-label">Gia dụng</span></a>
+          <a href="#"><span class="nav-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7e22ce" stroke-width="2"><circle cx="8" cy="18" r="3" /><circle cx="18" cy="18" r="3" /><path d="M8 18 12 8h5l1 10M5 8h7" /></svg></span><span class="nav-label">Xe cộ</span></a>
+          <a href="#"><span class="nav-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7e22ce" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z" /><path d="M4 5.5v14" /></svg></span><span class="nav-label">Sách</span></a>
+          <a href="#"><span class="nav-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7e22ce" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21.2l8.7-8.7a5.5 5.5 0 0 0 .1-7.9z" /></svg></span><span class="nav-label">Đồ miễn phí</span></a>
+        </nav>
+
+        <section class="category-strip" aria-label="Danh mục nổi bật">
+          <a class="category-tile" href="#">Gần bạn<span>Ưu tiên món đồ cùng khu vực</span></a>
+          <a class="category-tile" href="#">Mới đăng<span>Cập nhật tin thanh lý mới nhất</span></a>
+          <a class="category-tile" href="#">Giá dưới 500K<span>Nhiều lựa chọn tiết kiệm</span></a>
+          <a class="category-tile" href="#">Còn như mới<span>Đồ đẹp, sử dụng ít</span></a>
+        </section>
+
+        <section class="trust-strip" aria-label="Cam kết cộng đồng">
+          <div class="trust-item"><strong>✓ Người bán minh bạch</strong><span>Thông tin và lịch sử hoạt động rõ ràng</span></div>
+          <div class="trust-item"><strong>⌖ Ưu tiên giao dịch gần</strong><span>Dễ xem đồ và nhận hàng trực tiếp</span></div>
+          <div class="trust-item"><strong>♻ Mua bán bền vững</strong><span>Kéo dài vòng đời của mỗi món đồ</span></div>
+        </section>
+
+        <section class="section-card">
+          <div class="section-header">
+            <h1 class="section-title">Tin thanh lý mới dành cho bạn</h1>
+            <a class="view-all" href="#">XEM TẤT CẢ ›</a>
+          </div>
+          <div class="products-grid">
+            <article class="card-inner">
+              <svg class="product-art" viewBox="0 0 160 112"><rect width="160" height="112" fill="#faf5ff" rx="6" /><circle cx="80" cy="55" r="29" fill="#7e22ce" /><path d="M45 54a35 35 0 0 1 70 0" fill="none" stroke="#c084fc" stroke-width="10" /><rect x="42" y="50" width="13" height="32" rx="6" fill="#581c87" /><rect x="105" y="50" width="13" height="32" rx="6" fill="#581c87" /></svg>
+              <span class="condition-badge">Còn mới 90%</span><h2 class="product-title">Tai nghe Bluetooth V5.3 ít dùng</h2><div class="product-price">299.000₫</div><div class="product-meta"><span class="product-location">⌖ Quận 3, TP.HCM</span><span>5 phút trước</span></div>
+            </article>
+            <article class="card-inner">
+              <svg class="product-art" viewBox="0 0 160 112"><rect width="160" height="112" fill="#faf5ff" rx="6" /><path d="M57 31 80 20l23 11 18 22-18 13-8-12v43H65V54l-8 12-18-13z" fill="#9333ea" /><path d="M70 26q10 13 20 0" fill="none" stroke="#e9d5ff" stroke-width="4" /></svg>
+              <span class="condition-badge">Đã sử dụng</span><h2 class="product-title">Áo hoodie nỉ bông size M</h2><div class="product-price">149.000₫</div><div class="product-meta"><span class="product-location">⌖ Cầu Giấy, Hà Nội</span><span>12 phút trước</span></div>
+            </article>
+            <article class="card-inner">
+              <svg class="product-art" viewBox="0 0 160 112"><rect width="160" height="112" fill="#faf5ff" rx="6" /><rect x="66" y="38" width="28" height="56" rx="5" fill="#6b21a8" /><rect x="70" y="21" width="20" height="25" rx="3" fill="#c084fc" /><path d="M70 21h20l-5-9H75z" fill="#f43f5e" /></svg>
+              <span class="condition-badge">Chưa sử dụng</span><h2 class="product-title">Son lì tím đất mua nhầm màu</h2><div class="product-price">185.000₫</div><div class="product-meta"><span class="product-location">⌖ Hải Châu, Đà Nẵng</span><span>20 phút trước</span></div>
+            </article>
+            <article class="card-inner">
+              <svg class="product-art" viewBox="0 0 160 112"><rect width="160" height="112" fill="#faf5ff" rx="6" /><rect x="25" y="35" width="110" height="50" rx="7" fill="#7e22ce" /><g fill="#e9d5ff"><rect x="34" y="44" width="12" height="9" rx="2" /><rect x="50" y="44" width="12" height="9" rx="2" /><rect x="66" y="44" width="12" height="9" rx="2" /><rect x="82" y="44" width="12" height="9" rx="2" /><rect x="98" y="44" width="12" height="9" rx="2" /><rect x="114" y="44" width="12" height="9" rx="2" /><rect x="42" y="58" width="12" height="9" rx="2" /><rect x="58" y="58" width="44" height="9" rx="2" /><rect x="106" y="58" width="12" height="9" rx="2" /></g></svg>
+              <span class="condition-badge">Còn bảo hành</span><h2 class="product-title">Bàn phím cơ Lavender RGB</h2><div class="product-price">690.000₫</div><div class="product-meta"><span class="product-location">⌖ Thủ Đức, TP.HCM</span><span>32 phút trước</span></div>
+            </article>
+            <article class="card-inner">
+              <svg class="product-art" viewBox="0 0 160 112"><rect width="160" height="112" fill="#faf5ff" rx="6" /><path d="M76 21h8v57h-8zM49 84h62v8H49z" fill="#6b21a8" /><path d="M80 18 113 61H47z" fill="#c084fc" /><circle cx="80" cy="58" r="12" fill="#fff" opacity=".65" /></svg>
+              <span class="condition-badge">Còn mới 95%</span><h2 class="product-title">Đèn học bàn LED chống cận</h2><div class="product-price">210.000₫</div><div class="product-meta"><span class="product-location">⌖ Ninh Kiều, Cần Thơ</span><span>45 phút trước</span></div>
+            </article>
+            <article class="card-inner">
+              <svg class="product-art" viewBox="0 0 160 112"><rect width="160" height="112" fill="#faf5ff" rx="6" /><rect x="57" y="19" width="46" height="76" rx="20" fill="#9333ea" /><rect x="66" y="13" width="28" height="12" rx="5" fill="#581c87" /><path d="M66 51h28" stroke="#d8b4fe" stroke-width="3" /></svg>
+              <span class="condition-badge">Chưa sử dụng</span><h2 class="product-title">Bình giữ nhiệt inox 800ml</h2><div class="product-price">125.000₫</div><div class="product-meta"><span class="product-location">⌖ Biên Hòa, Đồng Nai</span><span>1 giờ trước</span></div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div><h2 class="footer-heading">HỖ TRỢ NGƯỜI DÙNG</h2><p>Trung tâm trợ giúp</p><p>Hướng dẫn đăng tin</p><p>Kinh nghiệm giao dịch an toàn</p></div>
+        <div><h2 class="footer-heading">VỀ PURPSHOP</h2><p>Chợ thanh lý cộng đồng</p><p>Quy chế hoạt động</p><p>Điều khoản sử dụng</p></div>
+        <div><h2 class="footer-heading">DANH MỤC PHỔ BIẾN</h2><p>Điện tử · Nội thất · Gia dụng</p><p>Thời trang · Sách · Xe cộ</p></div>
+        <div><h2 class="footer-heading">THEO DÕI CHÚNG TÔI</h2><p>Facebook · Instagram · TikTok</p></div>
+      </footer>
+    </div>
+  </body>
+</html>
